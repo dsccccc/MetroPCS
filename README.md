@@ -5,8 +5,8 @@ Price filter: promotional price < $500 USD.
 
 |MetroPCS 12/22/2026|color|memory|eSIM|price|status|shipping from|shipping to|
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-|Apple iPhone 16e|Black|128GB|True|99.99|AVAILABLE|12/21/2026|12/24/2026|
-|Apple iPhone 15|Black|128GB|True|199.99|AVAILABLE|12/21/2026|12/24/2026|
+|Apple iPhone 16e|Black|128GB|True|99.99|AVAILABLE|12/22/2026|12/28/2026|
+|Apple iPhone 15|Black|128GB|True|429.99|AVAILABLE|12/22/2026|12/28/2026|
 
 ## Tested Environment
 ✔ Ubuntu 22.04
